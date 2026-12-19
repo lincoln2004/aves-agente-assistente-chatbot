@@ -2,6 +2,9 @@
 
 Código do agente **Seriema**, assistente especializado na identificação, observação ética e conservação das aves da região de Goiás (Cerrado).
 
+<img width="1916" height="877" alt="{46520625-1608-46F2-9D7E-CCAF6A52EC8B}" src="https://github.com/user-attachments/assets/79951f69-b8aa-4f84-b1b5-fa479097c097" />
+
+
 ## Estrutura Atual
 
 ```text
